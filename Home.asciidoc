@@ -1,3 +1,3 @@
 
-
+image::https://github.com/T-NOVA/TeNOR/blob/master/tenor_logo.png[tenor_logo]
 TeNOR is the NFV Orchestrator from the FP7-TNOVA project, enabling Network Functions Virtualization as a Service over Virtualised Infrastructures
